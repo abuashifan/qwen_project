@@ -1,0 +1,67 @@
+```
+# Documentation builds and artifacts
+docs/_build/
+docs/build/
+docs/.vuepress/dist/
+docs/.vitepress/dist/
+
+# Dependencies that might be used in docs
+node_modules/
+
+# Temporary files
+*.tmp
+*.swp
+
+# Logs
+*.log
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Editor files
+.vscode/
+.idea/
+
+# Python cache (if any Python tools used for docs)
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Coverage reports
+coverage/
+htmlcov/
+.coverage
+
+# Build artifacts that might be generated during documentation
+dist/
+build/
+target/
+.gradle/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Compression files
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+```
